@@ -249,5 +249,7 @@ Staff: check-in and reset updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
